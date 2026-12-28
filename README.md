@@ -1,4 +1,4 @@
-# Capacitación y Adiestramiento Técnico 2019–2026
+# Capacitación y Adiestramiento Técnico 2019–2027
 
 Tablero de análisis de inscripciones y asistencias de Capacitación y Adiestramiento Técnico (IMSS · Prestaciones Sociales · DATMP).
 
